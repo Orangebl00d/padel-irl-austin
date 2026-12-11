@@ -1,0 +1,8 @@
+Padel IRL | Austin draft league
+Repository https://github.com/Orangebl00d/padel-irl-austin
+GitHub Pages https://orangebl00d.github.io/padel-irl-austin/
+Static site served from the root of main. No build step.
+index.html contains the season, fees, partners and contact information.
+style.css and assets contain the responsive design, Siux logo, court rendering, generated illustration of teammates, Anton webfont and its license.
+main.js controls draft order, navigation, local calendar export and a visitor-reviewed mailto form. Registration is by email and has no server-side storage.
+Supabase, Railway, dependencies and environment variables: none.
